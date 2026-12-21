@@ -1,51 +1,35 @@
+# Logistics and Supply Chain Data Analysis
 
-# Hi, I'm Aisha Mohamed Hussein 👋
+Independent academic project by Aisha Mohamed Hussein, exploring operational performance using Python and statistical methods.
 
-## Software Development Student | MSc Statistics
+## Project overview
 
-I'm based in Dublin, Ireland, currently pursuing a Higher Diploma in Science in Software Development at Maynooth University.
+The project presentation describes 32,065 hourly observations from a Southern California logistics network, covering January 2021–January 2024, with 26 features and four targets.
 
-My background combines statistics, data analytics and software development. I enjoy solving real-world problems through programming and data-driven solutions.
+## Methodology
 
-## 🎓 Education
+- Data cleaning and timestamp-based feature engineering
+- Outlier detection and IQR-based winsorisation
+- Exploratory data analysis and visualisation
+- Multiple linear regression, one-way ANOVA and logistic regression
+- Bayesian inference, proportion testing and an independent samples t-test
 
-- Higher Diploma in Science (Software Development) — Maynooth University, Ireland
-- Master of Science in Statistics — Osmania University, India
-- Bachelor of Science — Osmania University, India
+## Reported findings
 
-## 💻 Technical Skills
-
-- **Programming:** Python, Java, JavaScript, TypeScript, SQL
-- **Data Analytics:** Pandas, NumPy, Matplotlib, Seaborn
-- **Mobile Development:** React Native, Expo
-- **Databases:** PostgreSQL, Firebase
-- **Software Testing:** Selenium WebDriver, TestNG, Jest
-- **Development Tools:** Git, GitHub, Jira
-
-## 🚀 Academic Projects
-
-| Project | Technologies |
+| Research question | Reported finding |
 |---|---|
-| Logistics and Supply Chain Analysis | Python, Statistics |
-| TikTok Sentiment Analysis | Python, NLP, VADER |
-| MintedMU Student Marketplace | React Native, TypeScript, Firebase |
-| Parcel Delivery Management System | Java, OOP |
-| Relational Database Design | SQL, PostgreSQL |
-| Web Application Test Automation | Java, Selenium, TestNG |
+| Delivery time deviation | Multiple regression was not statistically significant (p = 0.380). |
+| Fuel consumption across risk categories | ANOVA was not significant (p = 0.742). |
+| Order fulfilment | Logistic regression was not significant (p = 0.600). |
+| Performance benchmark | The reported observed rate of 61.7% was below the project's 85% comparison benchmark. |
+| Loading time | The one-tailed t-test was not significant (p = 0.939). |
 
-## 🌱 Currently Learning
+The presentation uses both fulfilment and on-time delivery terminology for the benchmark analysis. The exact outcome definition and the benchmark's provenance should be verified before interpreting this as an operational KPI. Non-significant findings do not establish that effects are absent.
 
-- Software engineering
-- Full-stack development
-- Data analytics
-- Automated software testing
+## Project materials
 
-## 🎯 Career Interests
+- [Original presentation](Logistics_Analysis_Presentation.pptx)
 
-- Data Analytics
-- Software Development
-- Data Science
-- Software Quality Assurance
+## Reproducibility
 
-Open to internship, graduate and entry-level opportunities in Ireland.
-
+This repository is a project case study. The original Python notebook and dataset are currently unavailable, so the results above are reported from the presentation and have not been independently reproduced. The original code and dataset may be added later if recovered and permitted to share.
