@@ -1,35 +1,38 @@
-# Logistics and Supply Chain Data Analysis
 
-Independent academic project by Aisha Mohamed Hussein, exploring operational performance using Python and statistical methods.
+# Hi, I'm Aisha Mohamed Hussein 👋
 
-## Project overview
+## Software Development Student | MSc Statistics
 
-The project presentation describes 32,065 hourly observations from a Southern California logistics network, covering January 2021–January 2024, with 26 features and four targets.
+I'm currently pursuing a Higher Diploma in Science in Software Development at Maynooth University, Ireland.
 
-## Methodology
+My background combines statistics, data analytics and software development.
 
-- Data cleaning and timestamp-based feature engineering
-- Outlier detection and IQR-based winsorisation
-- Exploratory data analysis and visualisation
-- Multiple linear regression, one-way ANOVA and logistic regression
-- Bayesian inference, proportion testing and an independent samples t-test
+## 🎓 Education
 
-## Reported findings
+- Higher Diploma in Software Development — Maynooth University
+- MSc Statistics — Osmania University
+- Bachelor of Science — Osmania University
 
-| Research question | Reported finding |
-|---|---|
-| Delivery time deviation | Multiple regression was not statistically significant (p = 0.380). |
-| Fuel consumption across risk categories | ANOVA was not significant (p = 0.742). |
-| Order fulfilment | Logistic regression was not significant (p = 0.600). |
-| Performance benchmark | The reported observed rate of 61.7% was below the project's 85% comparison benchmark. |
-| Loading time | The one-tailed t-test was not significant (p = 0.939). |
+## 💻 Technical Skills
 
-The presentation uses both fulfilment and on-time delivery terminology for the benchmark analysis. The exact outcome definition and the benchmark's provenance should be verified before interpreting this as an operational KPI. Non-significant findings do not establish that effects are absent.
+- Python, Java, JavaScript, TypeScript, SQL
+- React Native, Expo, Firebase
+- Pandas, NumPy, Matplotlib, Seaborn
+- PostgreSQL, Selenium, TestNG
+- Git, GitHub, Jira
 
-## Project materials
+## 🚀 Projects
 
-- [Original presentation](Logistics_Analysis_Presentation.pptx)
+- Logistics and Supply Chain Data Analysis
+- TikTok Sentiment Analysis
+- MintedMU Sustainable Student Marketplace
+- Parcel Delivery Management System
+- Relational Database Development
+- Web Application Test Automation
 
-## Reproducibility
+## 🎯 Career Interests
 
-This repository is a project case study. The original Python notebook and dataset are currently unavailable, so the results above are reported from the presentation and have not been independently reproduced. The original code and dataset may be added later if recovered and permitted to share.
+Data Analytics | Software Development | Data Science | Software Quality Assurance
+
+Open to internship, graduate and entry-level opportunities in Ireland.
+
